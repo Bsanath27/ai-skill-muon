@@ -1,0 +1,3 @@
+- active_context.md must stay under 200 lines
+- Only store critical decisions
+- Never duplicate information

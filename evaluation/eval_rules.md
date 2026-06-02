@@ -1,0 +1,3 @@
+- Must follow ticket constraints
+- Must not modify unrelated code
+- Must be logically correct
